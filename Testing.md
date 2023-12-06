@@ -6,8 +6,8 @@ With a Wireflow you show what an interaction on a website will look like. A Wire
 * Is the sketch clear? Write comments about your sketch.
 * Process the feedback if necessary.
 
-# Feedback
+# Feedback/issues
 
-The interaction is very clear and she liked the idea. She didn't have a lot to say about it, but that it's very nice and she's curious on what it's going to look like and if it's going to work in the end. Especially with the javascript (interactive) part. 
+![Schermafbeelding 2023-12-06 121954](https://github.com/smolgeorgie/fix-the-flow-wireflow/assets/144005439/3577d5ce-1116-4341-9e32-b41e830b634c)
 
-As for feedback that someone else gave me, he told me to make a more specific breakdown sketch of the navigation with content, so that I have a better idea on how it's supposed to look like. It should give me more of an overview and how to design it with css. He said I have to start with CSS and do javascript in the end.  
+![Schermafbeelding 2023-12-06 122224](https://github.com/smolgeorgie/fix-the-flow-wireflow/assets/144005439/03594ea3-a26d-4f99-9e1a-cb055603b6d6)
