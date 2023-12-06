@@ -8,4 +8,6 @@ With a Wireflow you show what an interaction on a website will look like. A Wire
 
 # Feedback
 
-The interaction is very clear and she liked the idea. She didn't have a lot to say about it, but it's very nice and she's curious on what it's going to look like and if it's going to work in the end. 
+The interaction is very clear and she liked the idea. She didn't have a lot to say about it, but that it's very nice and she's curious on what it's going to look like and if it's going to work in the end. Especially with the javascript (interactive) part. 
+
+As for feedback that someone else gave me, he told me to make a more specific breakdown sketch of the navigation with content, so that I have a better idea on how it's supposed to look like. It should give me more of an overview and how to design it with css. He said I have to start with CSS and do javascript in the end.  
