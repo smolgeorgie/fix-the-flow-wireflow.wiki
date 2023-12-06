@@ -8,6 +8,4 @@ With a Wireflow you show what an interaction on a website will look like. A Wire
 
 # Feedback
 
-## Second-year student
-
 The interaction is very clear and she liked the idea. She didn't have a lot to say about it, but it's very nice and she's curious on what it's going to look like and if it's going to work in the end. 
