@@ -16,7 +16,7 @@ I created a wireflow as a sketch and with the use of Figma. Figma is way more in
  
 My idea is to create a foldable dropdown navigation menu to have a better view of where you need to be and can go to. Because a navigation can be very chaotic and not really aesthetic, I want to make a change for the user that a navigation can look clean.
 
-As for the option dropdown menu right above the "top 5 stakeholders", the user can easily switch in what section of the stakeholders they want to look into. 
+As for the option dropdown menu right above the "top 5 stakeholders", the user can easily switch to what section of the stakeholders they want to look into. 
 
 ## Wireflow sketch
 
